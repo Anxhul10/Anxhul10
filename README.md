@@ -1,5 +1,7 @@
 ### *Hi there, I'm Anshul* :-)
 
+<img src="https://raw.githubusercontent.com/Anxhul10/Anxhul10/main/demo.gif" alt="demo" width="720" />
+
 ![](https://komarev.com/ghpvc/?username=Anxhul10)
 
 <details>
