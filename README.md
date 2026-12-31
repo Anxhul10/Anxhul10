@@ -1,10 +1,12 @@
-### *Hi there, I'm Anshul* :-)
+### Hi there, I'm Anshul :-)
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/Anxhul10/Anxhul10/main/demo.gif" alt="demo" width="720" />
 </p>
 
-Want to hear your contribution graph? Try [heatmap-music](https://github.com/Anxhul10/heatmap-music), a Firefox extension that plays it as music. Currently in review on Firefox Add-ons.
+Want to hear your contribution graph? Try [heatmap-music](https://github.com/Anxhul10/heatmap-music), a Firefox extension that turns your GitHub contribution graph into music.
+
+**Now published on [Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/github-contribution-music/)!**
 
 ![](https://komarev.com/ghpvc/?username=Anxhul10)
 
